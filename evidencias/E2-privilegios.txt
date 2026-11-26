@@ -1,0 +1,4 @@
+ grantee | table_schema | table_name | privilegios 
+---------+--------------+------------+-------------
+(0 filas)
+
