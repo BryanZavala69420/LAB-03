@@ -24,14 +24,6 @@ En este laboratorio se realizaron actividades de auditoría, gobierno de datos, 
 - Análisis de modificaciones y deshabilitación temporal del trigger de auditoría.
 - Conciliación de cambios, incluyendo la revisión del incidente relacionado con el RFC de María García.
 
-## Actividades realizadas en MongoDB
-
-- Revisión de los registros del servidor `mongod`.
-- Configuración y consulta del profiler.
-- Revisión de eventos de autenticación.
-- Análisis de usuarios, roles e instantáneas de privilegios.
-- Identificación de limitaciones de auditoría en MongoDB Community.
-
 ## Consideraciones de seguridad
 
 - Aplicar el principio de mínimo privilegio.
